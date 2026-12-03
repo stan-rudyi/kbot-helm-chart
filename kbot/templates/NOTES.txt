@@ -1,0 +1,2 @@
+kbot {{ .Chart.AppVersion }} installed as release {{ .Release.Name }}.
+Check the pod: kubectl get pods -l app={{ .Release.Name }}
